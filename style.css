@@ -1,0 +1,215 @@
+/*tampilan default untuk semua elemen*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/*Mengatur tampilan body*/
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-image: url('bg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/*Mengatur tampilan kontainer utama*/
+.container {
+  display: flex;
+  gap: 5px;
+}
+
+/*Mengatur tampilan kontainer judul*/
+.title-container {
+  text-align: center;
+}
+
+/*Mengatur tampilan input pada kontainer judul*/
+.title-container input {
+  font-size: 35px;
+  padding: 10px;
+  text-align: center;
+  background-color: rgba(147, 19, 19, 0.501);
+  border-radius: 5px;
+  color:  #ffbf00;
+  border: 1px solid #ffffff;
+  margin: 5px;
+  text-shadow: 1px 2px 1px rgb(255, 255, 255); 
+  transform: translateZ(0); 
+}
+
+/*Mengatur tampilan sidebar*/
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: auto;
+  background-color: rgba(147, 19, 19, 0.501);
+  border-radius: 5px;
+  border: 1px solid #ffffff
+}
+
+/*Mengatur tampilan timer*/
+.timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  width: 150px;
+  height: 100px;
+  background: rgb(192, 154, 154);
+  border-radius: 4px;
+  margin: 10px;
+}
+
+/*Mengatur tampilan jumlah bendera*/
+.stats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 150px;
+  height: 100px;
+  background: rgb(192, 154, 154);
+  border-radius: 4px;
+  margin: 10px;
+}
+.stats p {
+  margin: 12px;
+}
+
+/*Mengatur tampilan kontainer utama permainan*/
+.main {
+  background: rgba(147, 19, 19, 0.501);
+  border-radius: 5px;
+  border: 1px solid #ffffff
+}
+
+/*Mengatur tampilan grid permainan*/
+.grid {
+  display: grid;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+/*Mengatur tampilan kotak pada grid permainan*/
+.square {
+  width: 27px;
+  height: 27px;
+  background: #ffffff;
+  margin: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+}
+
+/*Mengatur tampilan select pada tombol New Game*/
+.newGame select {
+  background-color: #f2f2f2; 
+  color: #333333; 
+  font-size: 14px; 
+}
+
+/*Mengatur tampilan gambar dalam kotak permainan*/
+.square img {
+  height: auto;
+  max-width: 75%;
+}
+
+/*Mengatur tampilan ikon kustom*/
+.custom-icon {
+  width: 215px; 
+  height: 170px; 
+}
+
+/*Mengatur tampilan kotak yang sudah terbuka*/
+.square.discovered {
+  background: #ffbf00;
+}
+
+/*Mengatur tampilan kotak saat dihover*/
+.square:hover {
+  background: rgb(184, 104, 104);
+}
+
+/*Mengatur tampilan tombol dalam sidebar*/
+.buttons {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 150px;
+  padding: 10px;
+  border-radius: 5px;
+  background: rgb(192, 154, 154);
+  margin: 5px;
+}
+
+/*Mengatur tampilan tombol New Game*/
+.newGame {
+  display: flex;
+  margin-top: 20px;
+  flex-direction: column;
+}
+
+/*Mengatur tampilan tombol pada sidebar*/
+.buttons button {
+  cursor: pointer;
+  background: rgb(156, 56, 56);
+  border: none;
+  border-radius: 2px;
+  color: white;
+  border-radius: 7px;
+  margin: 3px;
+}
+
+/*Mengatur tampilan tombol pada sidebar saat dihover*/
+.buttons button:hover {
+  background: rgb(184, 104, 104);
+}
+
+/*Mengatur margin dan sudut kelengkungan kotak newgame*/
+.newGame select {
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+/*Menyesuaikan tampilan kotak SweetAlert2*/
+.swal2-popup {
+  width: auto; /* Mengatur lebar kotak SweetAlert2 */
+  height: auto; /* Mengatur tinggi kotak SweetAlert2 */
+  cursor: pointer;
+  background: rgba(243, 242, 242, 0.736);
+  border: none;
+  border-radius: 2px;
+  color: rgb(1, 1, 1);
+  border-radius: 30px;
+}
+
+/*Mengatur tampilan tombol konfirmasi pada SweetAlert2*/
+.swal2-popup .swal2-confirm {
+  background-color:rgb(156, 56, 56); 
+  color: #ffffff; 
+  border-radius: 15px;
+  border: none;
+}
+
+/*Mengatur tampilan kotak konfirmasi saat dihover*/
+.swal2-popup .swal2-confirm:hover {
+  background-color: rgb(184, 104, 104); 
+  color: #ffffff; 
+}
+
+/*Mengatur tampilan judul pada SweetAlert2*/
+.swal2-title {
+  font-size: 35px; 
+  color: rgb(0, 0, 0);
+}

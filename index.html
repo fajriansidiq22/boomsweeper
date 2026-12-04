@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset='utf-8'>
+  <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+  <title>BOOMSWEEPER</title>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+  <link rel='icon' href='logo.png'>
+  
+</head>
+  <script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>
+  <script src='index.js' defer></script>
+  
+  <audio id="newGameSound" src="./sound/start.mp3"></audio>
+  <audio id="openBoxSound" src="./sound/check.mp3"></audio>
+  <audio id="blowSound" src="./sound/Lose.mp3"></audio>
+  <audio id="winSound" src="./sound/win.mp3"></audio>
+  <audio id="flagSound" src="./sound/Ok.mp3"></audio>
+  <audio id="pauseSound" src="./sound/pause.mp3"></audio>
+  <audio id="guideSound" src="./sound/guide.mp3"></audio>
+
+<body>
+  </div>
+  <div class="title-container">
+    <input type="text" value="BOOMSWEEPER" readonly>
+  <div class="container">
+    <div class="sidebar">
+      <div class="stats">
+        <img src="./src/flag_ok.png" alt="" style="height: auto; max-width: 35%;">
+        <p id="minesCount"></p>
+      </div>
+      <div class="timer">
+        <img src="./src/stopwatch.png" alt="" style="height: auto; max-width: 40%;">
+        <p><span id="hours">00</span>: <span id="minutes">00</span>: <span id="seconds">00</span> </p>
+      </div>
+      <div class="buttons">
+        <button id="pauseBtn" onclick="pause()">Pause</button>
+        <div class="newGame">
+          <select name="" id="sizeGrid">
+            <option value="Beginner" selected>Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Expert">Expert</option>
+          </select>
+          <button onclick="newGame()">New Game</button>
+          <button onclick="showGuide()">Guide</button>
+        </div>
+      </div>
+    </div>
+    <div class="main" id="main">
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+</body>
+
+</html>
