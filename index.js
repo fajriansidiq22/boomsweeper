@@ -454,14 +454,14 @@ function showGuide() {
   Swal.fire({
     title: 'Guide',
     html: `
-      <ol>
+      <ul style="list-style: none; padding: 0; margin: 0;">
         <li> ○ Use the left button to open a box</li>
         <li><img src="./src/guide1.png" style="width: 125px; height: auto; display: block; margin: 0 auto;"></li>
         <li> ○ Each number indicates the number of bombs around it</li>
         <li><img src="./src/guide3.png" style="width: 125px; height: auto; display: block; margin: 0 auto;"></li>
         <li> ○ Use the right button to mark a box</li>
         <li><img src="./src/guide2.png" style="width: 240px; height: auto; display: block; margin: 0 auto;"></li>
-      </ol>
+      </ul>
     `,
     showCloseButton: true,
     confirmButtonText: 'Close',
